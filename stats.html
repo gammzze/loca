@@ -1,0 +1,128 @@
+<!doctype html>
+<html class="no-js" lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Rakamlarla Loca | Loca</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="css/nice-select.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/slicknav.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main id="main">
+        <section class="loca-pagehead">
+            <div class="container">
+                <h1>Rakamlarla Loca</h1>
+                <div class="loca-crumb"><a href="index.html">Ana Sayfa</a> / Rakamlarla Loca</div>
+            </div>
+        </section>
+
+        <!-- SAYAÇLAR -->
+        <section class="loca-section pb-0">
+            <div class="container">
+                <div class="row loca-stats-row">
+                    <div class="col-lg-2 col-md-4 col-6"><div class="loca-stat"><div class="num"><span class="counter">1250</span>+</div><div class="lbl">Etkinlik</div></div></div>
+                    <div class="col-lg-2 col-md-4 col-6"><div class="loca-stat"><div class="num"><span class="counter">480</span>K</div><div class="lbl">Satılan Bilet</div></div></div>
+                    <div class="col-lg-2 col-md-4 col-6"><div class="loca-stat"><div class="num"><span class="counter">215</span>K</div><div class="lbl">Üye</div></div></div>
+                    <div class="col-lg-2 col-md-4 col-6"><div class="loca-stat"><div class="num"><span class="counter">85</span></div><div class="lbl">Mekan</div></div></div>
+                    <div class="col-lg-2 col-md-4 col-6"><div class="loca-stat"><div class="num"><span class="counter">42</span></div><div class="lbl">Şehir</div></div></div>
+                    <div class="col-lg-2 col-md-4 col-6"><div class="loca-stat"><div class="num">%<span class="counter">96</span></div><div class="lbl">Memnuniyet</div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GRAFİKLER -->
+        <section class="loca-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mb-4"><div class="loca-chart">
+                        <h5>Yıllara Göre Satılan Bilet</h5><small>Bin adet, 2019 - 2026</small>
+                        <div class="cv"><canvas id="cYear" role="img" aria-label="Yıllara göre satılan bilet çizgi grafiği: 2019'da 12 binden 2026'da 480 bine yükseliş"></canvas></div>
+                    </div></div>
+                    <div class="col-lg-4 mb-4"><div class="loca-chart">
+                        <h5>Kategoriye Göre Satış</h5><small>Canlı veri: yönetim panelindeki etkinliklerden</small>
+                        <div class="cv"><canvas id="cCat" role="img" aria-label="Kategoriye göre satılan bilet halka grafiği"></canvas></div>
+                    </div></div>
+
+                    <div class="col-lg-6 mb-4"><div class="loca-chart">
+                        <h5>Şehirlere Göre Satış</h5><small>Bin adet, ilk 6 şehir</small>
+                        <div class="cv"><canvas id="cCity" role="img" aria-label="Şehirlere göre satış yatay çubuk grafiği"></canvas></div>
+                    </div></div>
+                    <div class="col-lg-6 mb-4"><div class="loca-chart">
+                        <h5>Aylık Satış Trendi (2026)</h5><small>Bin adet</small>
+                        <div class="cv"><canvas id="cMonth" role="img" aria-label="2026 aylık satış çubuk grafiği"></canvas></div>
+                    </div></div>
+
+                    <div class="col-lg-4 mb-4"><div class="loca-chart">
+                        <h5>Ödeme Yöntemi</h5><small>Yüzde</small>
+                        <div class="cv"><canvas id="cPay" role="img" aria-label="Ödeme yöntemi pasta grafiği"></canvas></div>
+                    </div></div>
+                    <div class="col-lg-4 mb-4"><div class="loca-chart">
+                        <h5>Satış Kanalı</h5><small>Yüzde</small>
+                        <div class="cv"><canvas id="cChan" role="img" aria-label="Satış kanalı kutupsal alan grafiği"></canvas></div>
+                    </div></div>
+                    <div class="col-lg-4 mb-4"><div class="loca-chart">
+                        <h5>Yaş Dağılımı</h5><small>Kullanıcı sayısı, bin</small>
+                        <div class="cv"><canvas id="cAge" role="img" aria-label="Yaş gruplarına göre kullanıcı çubuk grafiği"></canvas></div>
+                    </div></div>
+
+                    <div class="col-lg-6 mb-4"><div class="loca-chart tall">
+                        <h5>Etkinlik Doluluk Oranı</h5><small>Canlı veri: satılan / kapasite (%)</small>
+                        <div class="cv"><canvas id="cFill" role="img" aria-label="Etkinliklerin doluluk oranı yatay çubuk grafiği"></canvas></div>
+                    </div></div>
+                    <div class="col-lg-6 mb-4"><div class="loca-chart tall">
+                        <h5>Müşteri Memnuniyeti</h5><small>10 üzerinden puan</small>
+                        <div class="cv"><canvas id="cSat" role="img" aria-label="Müşteri memnuniyeti radar grafiği"></canvas></div>
+                    </div></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <!-- JS (sıra önemli!) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/imagesloaded.pkgd.min.js"></script>
+    <script src="js/scrollIt.js"></script>
+    <script src="js/jquery.scrollUp.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/nice-select.min.js"></script>
+    <script src="js/jquery.slicknav.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/tilt.jquery.js"></script>
+    <script src="js/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Loca (main.js'ten ÖNCE) -->
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/stats.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

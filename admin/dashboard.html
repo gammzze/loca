@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Dashboard | Loca Yönetim</title>
+    <link rel="shortcut icon" type="image/x-icon" href="../img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Anton&family=Monoton&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/custom.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin">
+    <div class="admin-wrap">
+        <aside id="adminSide"></aside>
+        <main class="admin-main">
+            <div class="a-head"><h1>Dashboard</h1><a class="abtn main" href="events.html" style="text-decoration:none">+ Yeni Etkinlik</a></div>
+
+            <div class="row" id="kpis"></div>
+
+            <div class="row">
+                <div class="col-lg-7"><div class="a-card"><h5>Kategoriye Göre Satılan Bilet</h5>
+                    <div style="position:relative;height:280px"><canvas id="dCat" role="img" aria-label="Kategoriye göre satılan bilet grafiği"></canvas></div></div></div>
+                <div class="col-lg-5"><div class="a-card"><h5>Son Gelen Mesajlar</h5><div id="lastMsgs"></div></div></div>
+            </div>
+            <div class="a-card"><h5>Son Duyurular</h5><div class="tbl-wrap"><table class="atable"><tbody id="lastAnn"></tbody></table></div></div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="../js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../js/popper.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/data.js"></script>
+    <script src="../js/store.js"></script>
+    <script src="../js/admin-layout.js"></script>
+    <script src="../js/admin-dashboard.js"></script>
+</body>
+</html>

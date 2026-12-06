@@ -1,0 +1,144 @@
+<!doctype html>
+<html class="no-js" lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>İletişim | Loca</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/themify-icons.css">
+    <link rel="stylesheet" href="css/nice-select.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/slicknav.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main id="main">
+        <section class="loca-pagehead">
+            <div class="container">
+                <h1>İletişim</h1>
+                <div class="loca-crumb"><a href="index.html">Ana Sayfa</a> / İletişim</div>
+            </div>
+        </section>
+
+        <!-- HARİTA + İLETİŞİM BİLGİSİ -->
+        <section class="loca-section pb-0">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 mb-4">
+                        <div class="loca-map">
+                            <iframe title="Loca genel merkez konumu, Maslak İstanbul"
+                                src="https://maps.google.com/maps?q=41.1086,29.0200&z=15&hl=tr&output=embed"
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 mb-4">
+                        <div class="loca-info"><div class="ic"><i class="fa fa-map-marker"></i></div><div><h6>Adres</h6><p>Maslak Mah. Sahne Sk. No:1<br>Sarıyer / İstanbul</p></div></div>
+                        <div class="loca-info"><div class="ic"><i class="fa fa-phone"></i></div><div><h6>Telefon</h6><p><a href="tel:+902125550123">+90 (212) 555 01 23</a></p></div></div>
+                        <div class="loca-info"><div class="ic"><i class="fa fa-envelope"></i></div><div><h6>E-posta</h6><p><a href="mailto:destek@loca.com.tr">destek@loca.com.tr</a></p></div></div>
+                        <div class="loca-info"><div class="ic"><i class="fa fa-clock-o"></i></div><div><h6>Çalışma Saatleri</h6><p>Her gün 08:00 - 24:00</p></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ŞİKAYET / ÖNERİ FORMU -->
+        <section class="loca-section">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="loca-form-box">
+                            <h3>Şikayet &amp; Öneri Formu</h3>
+                            <p>Mesajınız müşteri ilişkileri temsilcimize e-posta ile iletilir.</p>
+
+                            <form id="contactForm" novalidate>
+                                <div class="loca-field">
+                                    <label>Mesaj Türü</label>
+                                    <div class="loca-radio" role="radiogroup" aria-label="Mesaj türü">
+                                        <label><input type="radio" name="type" value="Şikayet" checked>Şikayet</label>
+                                        <label><input type="radio" name="type" value="Öneri">Öneri</label>
+                                        <label><input type="radio" name="type" value="Teşekkür">Teşekkür</label>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 loca-field">
+                                        <label for="fName">Ad Soyad <span aria-hidden="true">*</span></label>
+                                        <input type="text" id="fName" name="name" autocomplete="name" required aria-describedby="eName">
+                                        <div class="loca-err" id="eName">Lütfen adınızı yazın.</div>
+                                    </div>
+                                    <div class="col-md-6 loca-field">
+                                        <label for="fMail">E-posta <span aria-hidden="true">*</span></label>
+                                        <input type="email" id="fMail" name="email" autocomplete="email" required aria-describedby="eMail">
+                                        <div class="loca-err" id="eMail">Geçerli bir e-posta adresi girin.</div>
+                                    </div>
+                                </div>
+                                <div class="loca-field">
+                                    <label for="fTitle">Başlık <span aria-hidden="true">*</span></label>
+                                    <input type="text" id="fTitle" name="title" maxlength="100" required aria-describedby="eTitle">
+                                    <div class="loca-err" id="eTitle">Başlık en az 5 karakter olmalı.</div>
+                                </div>
+                                <div class="loca-field">
+                                    <label for="fMsg">İçerik <span aria-hidden="true">*</span></label>
+                                    <textarea id="fMsg" name="message" maxlength="1000" required aria-describedby="eMsg"></textarea>
+                                    <div class="loca-count"><span id="cnt">0</span> / 1000</div>
+                                    <div class="loca-err" id="eMsg">İçerik en az 20 karakter olmalı.</div>
+                                </div>
+                                <div class="loca-field">
+                                    <label class="loca-check" style="font-weight:400">
+                                        <input type="checkbox" id="fKvkk" required aria-describedby="eKvkk">
+                                        <span>Kişisel verilerimin yanıt verilmesi amacıyla işlenmesini kabul ediyorum (KVKK).</span>
+                                    </label>
+                                    <div class="loca-err" id="eKvkk">Devam etmek için onay vermelisiniz.</div>
+                                </div>
+                                <button type="submit" class="loca-btn" style="cursor:pointer">Gönder</button>
+                                <div class="loca-ok" id="okBox" role="status"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+    <!-- JS (sıra önemli!) -->
+    <script src="js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/imagesloaded.pkgd.min.js"></script>
+    <script src="js/scrollIt.js"></script>
+    <script src="js/jquery.scrollUp.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/nice-select.min.js"></script>
+    <script src="js/jquery.slicknav.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/tilt.jquery.js"></script>
+    <script src="js/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Loca (main.js'ten ÖNCE) -->
+    <script src="js/data.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/contact-form.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

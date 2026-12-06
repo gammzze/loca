@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Sayfa İçerikleri | Loca Yönetim</title>
+    <link rel="shortcut icon" type="image/x-icon" href="../img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Anton&family=Monoton&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/custom.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin">
+    <div class="admin-wrap">
+        <aside id="adminSide"></aside>
+        <main class="admin-main">
+            <div class="a-head"><h1>Sayfa İçerikleri</h1></div>
+            <p class="hint">Burada yazdığınız metinler sitedeki <b>Hakkımızda</b> ve <b>Misyon-Vizyon</b> sayfalarının üst paragrafında görünür.</p>
+            <div class="row">
+                <div class="col-lg-6"><div class="a-card"><h5>Hakkımızda</h5>
+                    <div class="form-group"><label for="pAbout">Metin</label><textarea id="pAbout" class="form-control" rows="6" maxlength="600"></textarea></div>
+                    <button class="abtn main" data-save="about">Kaydet</button></div></div>
+                <div class="col-lg-6"><div class="a-card"><h5>Misyon-Vizyon</h5>
+                    <div class="form-group"><label for="pMission">Metin</label><textarea id="pMission" class="form-control" rows="6" maxlength="600"></textarea></div>
+                    <button class="abtn main" data-save="mission">Kaydet</button></div></div>
+            </div>
+            <div class="a-card">
+                <h5>Verileri Sıfırla</h5>
+                <p class="hint">Tüm etkinlik, duyuru ve sayfa değişikliklerini silip başlangıç verisine döner. (Gelen mesajlar silinmez.)</p>
+                <button class="abtn red" id="resetAll">Başlangıç verisine dön</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../js/popper.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/data.js"></script>
+    <script src="../js/store.js"></script>
+    <script src="../js/admin-layout.js"></script>
+    <script src="../js/admin-pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+/* ===== LOCA Admin Paneli (custom.css değişkenlerini kullanır) ===== */
+body.admin{background:var(--bg);color:var(--text);font-family:"Poppins",sans-serif;font-size:14px}
+.admin-wrap{display:flex;min-height:100vh}
+#adminSide{flex:0 0 250px;width:250px;background:var(--bg2);border-right:1px solid var(--line);padding:24px 16px;position:sticky;top:0;height:100vh;overflow:auto}
+.admin-main{flex:1;min-width:0;padding:30px}
+.a-logo{font-family:"Monoton","Anton",sans-serif;font-size:28px;color:var(--green);text-shadow:0 0 10px var(--green);display:block;text-align:center;margin-bottom:4px;text-decoration:none}
+.a-sub{text-align:center;color:var(--muted);font-size:12px;margin-bottom:26px}
+.a-nav a{display:flex;align-items:center;gap:12px;color:var(--text);padding:12px 14px;border-radius:10px;margin-bottom:6px;text-decoration:none;transition:.25s}
+.a-nav a i{width:20px;color:var(--green);text-align:center}
+.a-nav a:hover,.a-nav a.active{background:rgba(43,255,136,.12);color:var(--green);box-shadow:inset 3px 0 0 var(--green)}
+.a-nav .badge{margin-left:auto;background:var(--red);color:#fff;border-radius:10px;padding:3px 8px}
+.a-nav hr{border-color:var(--line);margin:14px 0}
+.a-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px}
+.a-head h1{font-size:34px;text-transform:uppercase;margin:0}
+.a-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:24px}
+.a-card h5{color:var(--yellow);text-transform:uppercase;font-size:16px;margin-bottom:14px}
+.a-kpi{text-align:center}
+.a-kpi .n{font-family:"Anton",sans-serif;font-size:38px;color:var(--yellow);text-shadow:0 0 14px rgba(255,230,0,.5)}
+.a-kpi .l{color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-size:12px}
+.a-kpi i{color:var(--green);font-size:22px;margin-bottom:6px}
+.atable{width:100%;color:var(--text);border-collapse:collapse}
+.atable th{color:var(--yellow);text-transform:uppercase;font-size:12px;letter-spacing:.5px;border-bottom:2px solid var(--line);padding:12px 10px;white-space:nowrap}
+.atable td{border-bottom:1px solid var(--line);padding:12px 10px;vertical-align:middle}
+.atable tr:hover td{background:rgba(255,255,255,.03)}
+.atable img{width:60px;height:42px;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.tbl-wrap{overflow-x:auto}
+.abadge{display:inline-block;border:1px solid var(--green);color:var(--green);border-radius:20px;padding:2px 10px;font-size:11px;margin-right:4px}
+.abadge.y{border-color:var(--yellow);color:var(--yellow)}.abadge.r{border-color:var(--red);color:var(--red)}
+.abtn{border:1px solid var(--green);background:transparent;color:var(--green);border-radius:8px;padding:6px 12px;cursor:pointer;transition:.2s;font-size:13px}
+.abtn:hover{background:var(--green);color:#000}
+.abtn.red{border-color:var(--red);color:var(--red)}.abtn.red:hover{background:var(--red);color:#fff}
+.abtn.main{background:var(--red);border-color:var(--red);color:#fff;padding:10px 22px;border-radius:30px;box-shadow:0 0 14px rgba(255,46,77,.5);font-weight:600}
+.abtn.main:hover{background:transparent;color:var(--red)}
+.admin .modal-content{background:var(--card);color:var(--text)}
+.admin .form-control,.admin select.form-control{background:var(--bg)!important;border:1px solid var(--line);color:var(--text)!important;border-radius:8px}
+.admin .form-control:focus{border-color:var(--green);box-shadow:0 0 10px rgba(43,255,136,.35)}
+.admin label{color:var(--text);font-weight:600;font-size:13px;margin-bottom:4px}
+.admin small,.admin .hint{color:var(--muted)}
+.admin input[type=file].form-control{padding:6px}
+.a-err{background:rgba(255,46,77,.12);border:1px solid var(--red);color:var(--red);border-radius:8px;padding:10px 14px;margin-bottom:14px;display:none;white-space:pre-line}
+.a-toast{position:fixed;right:24px;bottom:24px;background:var(--card);border:1px solid var(--green);color:var(--green);padding:12px 20px;border-radius:10px;box-shadow:0 0 20px rgba(43,255,136,.4);z-index:2000;display:none}
+.a-prev{max-width:140px;max-height:90px;border-radius:8px;border:1px solid var(--line);margin-top:8px;display:block}
+.a-tkt{display:flex;gap:8px;margin-bottom:8px}
+.a-msg{border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:10px;padding:16px 18px;margin-bottom:14px;background:var(--bg)}
+.a-msg h6{color:var(--text);margin:0 0 4px;font-size:16px}
+.a-msg .meta{color:var(--muted);font-size:12px;margin-bottom:8px}
+.a-login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 20% 20%,#1a0610,transparent 50%),radial-gradient(circle at 80% 80%,#06130d,transparent 50%),var(--bg)}
+.a-login .box{width:100%;max-width:420px;background:var(--card);border:1px solid var(--red);border-radius:18px;padding:36px;box-shadow:0 0 36px rgba(255,46,77,.35)}
+@media(max-width:991px){.admin-wrap{flex-direction:column}#adminSide{position:static;width:100%;height:auto;flex:none}.admin-main{padding:18px}}
+.atable td:nth-child(6){white-space:nowrap}

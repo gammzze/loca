@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Giriş | Loca Yönetim</title>
+    <link rel="shortcut icon" type="image/x-icon" href="../img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Anton&family=Monoton&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/custom.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin">
+    <main class="a-login">
+        <div class="box">
+            <a class="a-logo" href="../index.html" style="font-size:40px">LOCA</a>
+            <div class="a-sub">Yönetim Paneli Girişi</div>
+            <div class="a-err" id="loginErr" role="alert" style="display:none">Kullanıcı adı veya şifre hatalı.</div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="user">Kullanıcı Adı</label>
+                    <input type="text" id="user" class="form-control" autocomplete="username" required autofocus>
+                </div>
+                <div class="form-group">
+                    <label for="pass">Şifre</label>
+                    <input type="password" id="pass" class="form-control" autocomplete="current-password" required>
+                </div>
+                <button type="submit" class="abtn main w-100">Giriş Yap</button>
+            </form>
+            <p class="hint mt-3 mb-0" style="font-size:12px">Demo hesap: <b>admin</b> / <b>loca2026</b></p>
+        </div>
+    </main>
+    <script src="../js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../js/admin-login.js"></script>
+</body>
+</html>

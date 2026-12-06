@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Duyurular | Loca Yönetim</title>
+    <link rel="shortcut icon" type="image/x-icon" href="../img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Anton&family=Monoton&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/custom.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin">
+    <div class="admin-wrap">
+        <aside id="adminSide"></aside>
+        <main class="admin-main">
+            <div class="a-head"><h1>Duyurular <small id="count"></small></h1><button type="button" class="abtn main" id="newBtn">+ Yeni Duyuru</button></div>
+            <div class="a-card"><div class="tbl-wrap">
+                <table class="atable">
+                    <thead><tr><th>Görsel</th><th>Tarih</th><th>Başlık</th><th>Ekler</th><th></th></tr></thead>
+                    <tbody id="tbody"></tbody>
+                </table>
+            </div></div>
+        </main>
+    </div>
+
+    <!-- Duyuru Formu -->
+    <div class="modal fade" id="annModal" tabindex="-1" role="dialog" aria-labelledby="annTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document"><div class="modal-content">
+            <form id="annForm" novalidate>
+                <div class="modal-header"><h5 class="modal-title" id="annTitle">Duyuru</h5>
+                    <button type="button" class="close text-white" data-dismiss="modal" aria-label="Kapat"><span aria-hidden="true">&times;</span></button></div>
+                <div class="modal-body">
+                    <div class="a-err" id="annErr" role="alert"></div>
+                    <div class="form-row">
+                        <div class="form-group col-md-8"><label for="aTitle">Başlık *</label><input type="text" id="aTitle" class="form-control" maxlength="90"></div>
+                        <div class="form-group col-md-4"><label for="aDate">Tarih *</label><input type="date" id="aDate" class="form-control"></div>
+                    </div>
+                    <div class="form-group"><label for="aContent">İçerik *</label><textarea id="aContent" class="form-control" rows="5"></textarea></div>
+                    <div class="form-row">
+                        <div class="form-group col-md-4"><label for="aImg"><i class="fa fa-picture-o"></i> Resim</label><input type="file" id="aImg" class="form-control" accept="image/*"><img id="aPrev" class="a-prev" alt="" hidden></div>
+                        <div class="form-group col-md-4"><label for="aPdf"><i class="fa fa-file-pdf-o"></i> PDF Belgesi</label><input type="file" id="aPdf" class="form-control" accept="application/pdf,.pdf"><small id="aPdfInfo"></small></div>
+                        <div class="form-group col-md-4"><label for="aWord"><i class="fa fa-file-word-o"></i> Word Belgesi</label><input type="file" id="aWord" class="form-control" accept=".doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"><small id="aWordInfo"></small></div>
+                    </div>
+                    <small>Ekler 1 MB'a kadar tarayıcıda saklanır. Gerçek sistemde dosyalar sunucudaki <code>uploads/</code> klasörüne yüklenir.</small>
+                </div>
+                <div class="modal-footer"><button type="button" class="abtn" data-dismiss="modal">İptal</button><button type="submit" class="abtn main">Kaydet</button></div>
+            </form>
+        </div></div>
+    </div>
+
+    <script src="../js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="../js/popper.min.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+    <script src="../js/data.js"></script>
+    <script src="../js/store.js"></script>
+    <script src="../js/admin-layout.js"></script>
+    <script src="../js/admin-ann.js"></script>
+</body>
+</html>

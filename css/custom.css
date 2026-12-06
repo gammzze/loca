@@ -1,0 +1,264 @@
+/* ===== LOCA - Neon Tema  ===== */
+:root{
+  --bg:#07070d; --bg2:#0f0f1a; --card:#14141f; --line:#26263a;
+  --red:#ff2e4d; --green:#2bff88; --yellow:#ffe600;
+  --text:#f2f2f7; --muted:#a7a7ba;
+  --grad:linear-gradient(90deg,var(--red),var(--yellow));
+}
+body{background:var(--bg);color:var(--text);font-family:"Poppins","Muli",sans-serif}
+h1,h2,h3,h4,h5{font-family:"Anton","Poppins",sans-serif;letter-spacing:.5px}
+p{color:var(--muted)}
+a{transition:color .25s}
+.black_bg{background:var(--bg)!important}
+
+/* Erişilebilirlik */
+:focus-visible{outline:3px solid var(--yellow)!important;outline-offset:3px}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--yellow);color:#000;padding:10px 16px;z-index:9999;font-weight:700}
+.skip-link:focus{left:10px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Header */
+.header-area .main-header-area{background:rgba(7,7,13,.92);border-bottom:1px solid var(--line)}
+.header-area .main-header-area.sticky{background:rgba(7,7,13,.97)}
+.loca-logo{font-family:"Monoton","Anton",sans-serif;font-size:34px;color:var(--green);text-shadow:0 0 8px var(--green),0 0 22px rgba(43,255,136,.6);text-decoration:none;line-height:1;display:inline-block;padding:18px 0}
+.loca-logo:hover{color:var(--yellow);text-shadow:0 0 8px var(--yellow),0 0 22px rgba(255,230,0,.6);text-decoration:none}
+.header-area .main-header-area .main-menu ul li{margin:0 7px!important;white-space:nowrap}
+.header-area .main-header-area .main-menu ul li a{font-size:12.5px!important;font-family:"Poppins",sans-serif;font-weight:600;letter-spacing:.3px;white-space:nowrap}
+.header-area .main-header-area .main-menu ul li a:hover,
+.header-area .main-header-area .main-menu ul li a.active{color:var(--green)!important;text-shadow:0 0 10px rgba(43,255,136,.7)}
+.header-area .main-header-area .main-menu ul li .submenu{background:var(--card)!important;border:1px solid var(--line);border-top:2px solid var(--green)}
+.header-area .main-header-area .main-menu ul li .submenu li a{color:var(--text)!important;font-size:13px!important;padding:10px 18px!important}
+.header-area .main-header-area .buy_tkt .book_btn a{background:var(--red)!important;border:1px solid var(--red)!important;border-radius:30px;box-shadow:0 0 16px rgba(255,46,77,.7);font-family:"Poppins",sans-serif;font-weight:700}
+.header-area .main-header-area .buy_tkt .book_btn a:hover{background:transparent!important;color:var(--red)!important}
+.slicknav_menu{background:var(--bg2)!important}
+.slicknav_nav a:hover,.slicknav_nav a.active{color:var(--green)!important;background:transparent!important}
+
+/* Butonlar */
+.boxed-btn3,.loca-btn{background:var(--red)!important;border:1px solid var(--red)!important;color:#fff!important;border-radius:30px!important;padding:12px 30px;display:inline-block;font-weight:700;box-shadow:0 0 16px rgba(255,46,77,.55);text-decoration:none}
+.boxed-btn3:hover,.loca-btn:hover{background:transparent!important;color:var(--red)!important}
+.loca-btn-green{background:transparent!important;border-color:var(--green)!important;color:var(--green)!important;box-shadow:0 0 14px rgba(43,255,136,.4)}
+.loca-btn-green:hover{background:var(--green)!important;color:#000!important}
+
+/* Bölüm başlıkları */
+.loca-section{padding:90px 0}
+.loca-title{text-align:center;margin-bottom:50px}
+.loca-title h2{font-size:44px;text-transform:uppercase;color:var(--text);display:inline-block;position:relative;padding-bottom:14px}
+.loca-title h2::after{content:"";position:absolute;left:25%;right:25%;bottom:0;height:4px;border-radius:4px;background:var(--grad);box-shadow:0 0 12px var(--red)}
+.loca-title p{margin-top:14px}
+
+/* Hero slider */
+.loca-hero .item{position:relative;min-height:82vh;display:flex;align-items:center;background-size:cover;background-position:center;text-decoration:none!important;color:var(--text)}
+.loca-hero .item::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,7,13,.92) 25%,rgba(7,7,13,.35));}
+.loca-hero .content{position:relative;z-index:2;max-width:640px}
+.loca-badge{display:inline-block;background:var(--yellow);color:#000;font-weight:800;font-size:12px;letter-spacing:1.5px;padding:5px 14px;border-radius:20px;text-transform:uppercase;box-shadow:0 0 14px rgba(255,230,0,.6)}
+.loca-hero h1{font-size:68px;line-height:1.05;margin:18px 0;text-transform:uppercase;color:#fff;text-shadow:0 0 18px rgba(255,46,77,.6)}
+.loca-hero .meta{color:var(--green);font-weight:600;margin-bottom:8px}
+.loca-hero .price{color:var(--yellow);font-size:22px;font-weight:700;margin-bottom:22px}
+.loca-hero .owl-dots{position:absolute!important;bottom:26px;left:0!important;right:0;top:auto!important;transform:none!important;display:flex!important;flex-direction:row!important;justify-content:center}
+.loca-hero .owl-dot span{display:block;width:12px;height:12px;margin:0 6px;background:var(--line);border-radius:50%;transition:.3s}
+.loca-hero .owl-dot.active span{background:var(--green);box-shadow:0 0 10px var(--green);width:32px;border-radius:8px}
+.loca-hero .owl-nav button{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%!important;background:rgba(0,0,0,.55)!important;color:var(--green)!important;border:1px solid var(--green)!important;font-size:18px}
+.loca-hero .owl-nav .owl-prev{left:18px}.loca-hero .owl-nav .owl-next{right:18px}
+
+/* Filtre */
+.loca-filter{text-align:center;margin-bottom:36px}
+.loca-filter button{background:transparent;border:1px solid var(--line);color:var(--text);padding:8px 22px;margin:4px;border-radius:30px;font-weight:600;cursor:pointer;transition:.25s}
+.loca-filter button:hover,.loca-filter button.active{border-color:var(--green);color:#000;background:var(--green);box-shadow:0 0 14px rgba(43,255,136,.55)}
+
+/* Etkinlik kartı */
+.loca-card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;height:100%;transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column}
+.loca-card:hover{transform:translateY(-8px);border-color:var(--red);box-shadow:0 0 24px rgba(255,46,77,.35)}
+.loca-card .thumb{position:relative;height:210px;overflow:hidden}
+.loca-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.loca-card:hover .thumb img{transform:scale(1.08)}
+.loca-card .thumb .loca-badge{position:absolute;top:14px;left:14px}
+.loca-card .body{padding:22px;display:flex;flex-direction:column;flex:1}
+.loca-card h4{font-size:22px;text-transform:uppercase;margin-bottom:8px}
+.loca-card h4 a{color:var(--text);text-decoration:none}
+.loca-card h4 a:hover{color:var(--green)}
+.loca-card .info{color:var(--muted);font-size:14px;margin-bottom:4px}
+.loca-card .info i{color:var(--green);width:18px}
+.loca-card .foot{margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;align-items:center}
+.loca-card .price{color:var(--yellow);font-size:20px;font-weight:700}
+.loca-sold{color:var(--red);font-weight:700;font-size:12px}
+
+/* Duyurular */
+.loca-ann{display:flex;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:12px;padding:18px 22px;margin-bottom:14px;color:var(--text);cursor:pointer;transition:.3s}
+.loca-ann:hover{border-left-color:var(--red);transform:translateX(8px);box-shadow:0 0 18px rgba(255,46,77,.3)}
+.loca-ann .date{min-width:110px;color:var(--green);font-weight:700;font-size:14px}
+.loca-ann .ttl{font-weight:600;flex:1}
+.loca-ann .more{color:var(--yellow)}
+.modal-content{background:var(--card);color:var(--text);border:1px solid var(--red);box-shadow:0 0 30px rgba(255,46,77,.45)}
+.modal-header,.modal-footer{border-color:var(--line)}
+.modal-header .close{color:#fff;text-shadow:none;opacity:1}
+.modal-title{font-family:"Anton",sans-serif;text-transform:uppercase}
+.modal-body img{max-width:100%;border-radius:10px;margin-bottom:14px}
+.loca-files a{display:inline-block;margin:6px 8px 0 0;padding:6px 14px;border:1px solid var(--yellow);border-radius:20px;color:var(--yellow);font-size:13px;text-decoration:none}
+.loca-files a:hover{background:var(--yellow);color:#000}
+
+/* Sayaçlar */
+.loca-stats{background:linear-gradient(135deg,#1a0610,#06130d);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.loca-stat{text-align:center;padding:20px}
+.loca-stat .num{font-family:"Anton",sans-serif;font-size:54px;color:var(--yellow);text-shadow:0 0 16px rgba(255,230,0,.6)}
+.loca-stat .lbl{color:var(--text);text-transform:uppercase;letter-spacing:1.5px;font-size:13px}
+
+/* Footer */
+.footer{background:var(--bg2)!important;border-top:2px solid var(--red)}
+.loca-footer-top{padding:70px 0 40px}
+.loca-footer-top h5{color:var(--yellow);text-transform:uppercase;margin-bottom:18px;font-size:18px}
+.loca-footer-top p,.loca-footer-top li,.loca-footer-top a{color:var(--muted);font-size:14px}
+.loca-footer-top ul{list-style:none;padding:0}
+.loca-footer-top li{margin-bottom:8px}
+.loca-footer-top a:hover{color:var(--green);text-decoration:none}
+.loca-footer-top i{color:var(--green);margin-right:8px}
+.loca-social a{display:inline-flex;width:40px;height:40px;border:1px solid var(--green);border-radius:50%;align-items:center;justify-content:center;margin-right:8px;color:var(--green)}
+.loca-social a i{margin:0;color:inherit}
+.loca-social a:hover{background:var(--green);color:#000}
+.loca-designer{border-top:1px solid var(--line);padding:16px 0;text-align:center;font-size:13px;color:var(--muted)}
+.footer .copy-right_text{background:#000}
+
+@media(max-width:991px){.loca-hero h1{font-size:44px}.loca-title h2{font-size:32px}.loca-section{padding:60px 0}}
+@media(max-width:575px){.loca-hero .owl-nav{display:none}.loca-hero h1{font-size:34px}.loca-hero .item{min-height:70vh}.loca-ann{flex-wrap:wrap}.loca-ann .date{min-width:100%}.loca-stat .num{font-size:40px}}
+
+
+/* ===== Sayfa başlığı, liste, detay ===== */
+.loca-pagehead{padding:70px 0 50px;text-align:center;background:linear-gradient(135deg,#1a0610,#06130d);border-bottom:1px solid var(--line)}
+.loca-pagehead h1{font-size:54px;text-transform:uppercase;color:var(--text);text-shadow:0 0 18px rgba(255,46,77,.5)}
+.loca-crumb{color:var(--muted);font-size:14px}
+.loca-crumb a{color:var(--green);text-decoration:none}
+.loca-tools{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-bottom:30px}
+.loca-search{flex:1;min-width:240px;position:relative}
+.loca-search input{width:100%;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:30px;padding:12px 20px 12px 46px}
+.loca-search input:focus{border-color:var(--green);outline:none;box-shadow:0 0 12px rgba(43,255,136,.4)}
+.loca-search i{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--green)}
+.loca-sort button{background:transparent;border:1px solid var(--line);color:var(--text);padding:8px 16px;margin-left:6px;border-radius:30px;font-size:13px;cursor:pointer}
+.loca-sort button.active,.loca-sort button:hover{border-color:var(--yellow);color:#000;background:var(--yellow)}
+.loca-empty{text-align:center;padding:60px 0;color:var(--muted)}
+
+.loca-detail-img{width:100%;border-radius:16px;border:1px solid var(--line);box-shadow:0 0 30px rgba(255,46,77,.25);max-height:460px;object-fit:cover}
+.loca-detail h2{font-size:40px;text-transform:uppercase;margin:14px 0;color:var(--text)}
+.loca-detail h5{color:var(--yellow);text-transform:uppercase;margin:30px 0 14px}
+.loca-meta{list-style:none;padding:0;margin:0}
+.loca-meta li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--text)}
+.loca-meta i{color:var(--green);width:26px}
+.loca-feat{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
+.loca-feat li{border:1px solid var(--green);color:var(--green);border-radius:20px;padding:6px 16px;font-size:13px}
+.loca-gallery a{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px}
+.loca-gallery img{width:100%;height:150px;object-fit:cover;transition:transform .4s}
+.loca-gallery a:hover img{transform:scale(1.1)}
+.loca-buy{background:var(--card);border:1px solid var(--red);border-radius:16px;padding:26px;position:sticky;top:100px;box-shadow:0 0 26px rgba(255,46,77,.3)}
+.loca-buy h4{color:var(--yellow);text-transform:uppercase;margin-bottom:18px}
+.loca-buy label{display:block;color:var(--muted);font-size:13px;margin:12px 0 6px}
+.loca-buy label.loca-tkt{display:flex;margin:0 0 8px;color:var(--text);font-size:14px}
+.loca-tkt{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;cursor:pointer;transition:.25s}
+.loca-tkt:hover,.loca-tkt.sel{border-color:var(--green);box-shadow:0 0 12px rgba(43,255,136,.35)}
+.loca-tkt input{margin-right:10px;accent-color:#2bff88}
+.loca-tkt .p{color:var(--yellow);font-weight:700}
+.loca-qty{display:flex;align-items:center;gap:12px}
+.loca-qty button{width:38px;height:38px;border-radius:50%;border:1px solid var(--green);background:transparent;color:var(--green);font-size:20px;cursor:pointer}
+.loca-qty button:hover{background:var(--green);color:#000}
+.loca-qty span{font-size:20px;min-width:30px;text-align:center;font-weight:700}
+.loca-total{display:flex;justify-content:space-between;margin:20px 0;font-size:20px}
+.loca-total b{color:var(--yellow)}
+.loca-bar{height:10px;background:var(--line);border-radius:10px;overflow:hidden;margin-top:6px}
+.loca-bar span{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--yellow),var(--red));box-shadow:0 0 10px var(--green)}
+.loca-msg{margin-top:14px;padding:10px 14px;border-radius:10px;background:rgba(43,255,136,.12);border:1px solid var(--green);color:var(--green);display:none}
+@media(max-width:991px){.loca-pagehead h1{font-size:36px}.loca-detail h2{font-size:30px}.loca-buy{position:static;margin-top:30px}}
+
+
+/* =====  Duyurular + Kurumsal sayfalar ===== */
+.loca-news{display:flex;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:22px;transition:.3s;cursor:pointer;width:100%;text-align:left;padding:0;color:var(--text)}
+.loca-news:hover{border-color:var(--yellow);box-shadow:0 0 22px rgba(255,230,0,.25);transform:translateY(-4px)}
+.loca-news .img{flex:0 0 260px;min-height:170px;background-size:cover;background-position:center}
+.loca-news .txt{padding:22px 26px;flex:1}
+.loca-news .date{color:var(--green);font-weight:700;font-size:13px}
+.loca-news h4{font-size:24px;text-transform:uppercase;margin:8px 0;color:var(--text)}
+.loca-news p{margin:0 0 10px}
+.loca-news .att{font-size:12px;color:var(--yellow);margin-right:12px}
+.loca-news .new{background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 10px;border-radius:12px;margin-left:8px}
+
+.loca-lead{font-size:18px;max-width:820px;margin:0 auto 50px;text-align:center;color:var(--text)}
+.loca-icard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 24px;height:100%;text-align:center;transition:.3s}
+.loca-icard:hover{border-color:var(--green);box-shadow:0 0 22px rgba(43,255,136,.3);transform:translateY(-6px)}
+.loca-icard i{font-size:34px;color:var(--green);margin-bottom:16px;text-shadow:0 0 14px rgba(43,255,136,.7)}
+.loca-icard h5{text-transform:uppercase;color:var(--yellow);margin-bottom:10px}
+.loca-icard p{margin:0}
+.loca-big{border-radius:18px;padding:40px 34px;height:100%}
+.loca-big.red{background:linear-gradient(135deg,#2a0711,#14141f);border:1px solid var(--red);box-shadow:0 0 26px rgba(255,46,77,.3)}
+.loca-big.green{background:linear-gradient(135deg,#06241a,#14141f);border:1px solid var(--green);box-shadow:0 0 26px rgba(43,255,136,.25)}
+.loca-big i{font-size:40px;margin-bottom:16px}
+.loca-big.red i{color:var(--red)}.loca-big.green i{color:var(--green)}
+.loca-big h3{text-transform:uppercase;margin-bottom:14px;color:var(--text)}
+.loca-big p{color:var(--text);opacity:.85;margin:0}
+.loca-timeline{border-left:3px solid var(--green);margin:0 0 0 14px;padding-left:30px}
+.loca-timeline .it{position:relative;margin-bottom:30px}
+.loca-timeline .it::before{content:"";position:absolute;left:-40px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--yellow);box-shadow:0 0 12px var(--yellow)}
+.loca-timeline b{color:var(--yellow);font-family:"Anton",sans-serif;font-size:22px}
+@media(max-width:767px){.loca-news{flex-direction:column}.loca-news .img{flex:0 0 180px}}
+
+/* Düzeltmeler */
+h1,h2,h3,h4,h5,h6{color:var(--text)}
+.modal-title{color:var(--text)}
+.modal-body img{max-height:320px;width:100%;object-fit:cover}
+
+/* ===== Birimlerimiz ===== */
+.loca-venue .thumb{height:200px}
+.loca-venue .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;padding:0;list-style:none}
+.loca-venue .chips a{display:inline-block;border:1px solid var(--yellow);color:var(--yellow);border-radius:20px;padding:3px 12px;font-size:12px;text-decoration:none}
+.loca-venue .chips a:hover{background:var(--yellow);color:#000}
+.loca-link{color:var(--green);font-weight:600;text-decoration:none;font-size:14px}
+.loca-link:hover{color:var(--yellow);text-decoration:none}
+.loca-office{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--green);border-radius:14px;padding:28px;height:100%;transition:.3s}
+.loca-office:hover{border-color:var(--red);border-top-color:var(--red);box-shadow:0 0 22px rgba(255,46,77,.3);transform:translateY(-6px)}
+.loca-office h4{text-transform:uppercase;margin-bottom:14px;color:var(--yellow)}
+.loca-office ul{list-style:none;padding:0;margin:0 0 14px}
+.loca-office li{padding:6px 0;color:var(--muted);font-size:14px}
+.loca-office li i{color:var(--green);width:22px}
+.loca-faq .card{background:var(--card);border:1px solid var(--line);border-radius:12px!important;margin-bottom:12px;overflow:hidden}
+.loca-faq .card-header{background:transparent;border:0;padding:0}
+.loca-faq .card-header button{width:100%;text-align:left;background:transparent;border:0;color:var(--text);font-weight:600;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.loca-faq .card-header button:hover,.loca-faq .card-header button[aria-expanded="true"]{color:var(--green)}
+.loca-faq .card-header button i{transition:transform .3s}
+.loca-faq .card-header button[aria-expanded="true"] i{transform:rotate(180deg)}
+.loca-faq .card-body{color:var(--muted);padding:0 22px 20px}
+
+/* =====  İletişim ===== */
+.loca-map{border:1px solid var(--green);border-radius:16px;overflow:hidden;box-shadow:0 0 26px rgba(43,255,136,.25);line-height:0}
+.loca-map iframe{width:100%;height:420px;border:0;filter:invert(92%) hue-rotate(180deg) saturate(1.3) brightness(.95)}
+.loca-form-box{background:var(--card);border:1px solid var(--red);border-radius:16px;padding:34px;box-shadow:0 0 26px rgba(255,46,77,.25)}
+.loca-form-box h3{text-transform:uppercase;margin-bottom:6px}
+.loca-field{margin-bottom:18px}
+.loca-field label{display:block;color:var(--text);font-size:14px;font-weight:600;margin-bottom:6px}
+.loca-field label span{color:var(--red)}
+.loca-field input[type=text],.loca-field input[type=email],.loca-field textarea{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:12px 16px;transition:.25s}
+.loca-field textarea{min-height:150px;resize:vertical}
+.loca-field input:focus,.loca-field textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 12px rgba(43,255,136,.4)}
+.loca-field [aria-invalid="true"]{border-color:var(--red)!important;box-shadow:0 0 10px rgba(255,46,77,.45)}
+.loca-err{color:var(--red);font-size:13px;margin-top:5px;display:none}
+.loca-radio{display:flex;gap:12px;flex-wrap:wrap}
+.loca-radio label{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:30px;padding:8px 18px;cursor:pointer;margin:0;font-weight:500}
+.loca-radio input{margin-right:8px;accent-color:#2bff88}
+.loca-radio label:hover{border-color:var(--green)}
+.loca-count{text-align:right;color:var(--muted);font-size:12px;margin-top:4px}
+.loca-check{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:13px}
+.loca-check input{margin-top:4px;accent-color:#2bff88}
+.loca-ok{display:none;margin-top:18px;padding:14px 18px;border-radius:10px;background:rgba(43,255,136,.12);border:1px solid var(--green);color:var(--green)}
+.loca-info{display:flex;gap:16px;align-items:flex-start;margin-bottom:22px}
+.loca-info .ic{flex:0 0 52px;height:52px;border-radius:50%;border:1px solid var(--green);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:20px;box-shadow:0 0 14px rgba(43,255,136,.4)}
+.loca-info h6{color:var(--yellow);text-transform:uppercase;margin:0 0 4px;font-family:"Anton",sans-serif;letter-spacing:.5px}
+.loca-info p{margin:0}
+.loca-info a{color:var(--text)}
+.loca-field label.loca-check span{color:var(--muted)}
+
+/* =====  Rakamlarla Loca (grafikler) ===== */
+.loca-chart{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;height:100%;transition:.3s}
+.loca-chart:hover{border-color:var(--green);box-shadow:0 0 22px rgba(43,255,136,.25)}
+.loca-chart h5{color:var(--yellow);text-transform:uppercase;margin-bottom:4px;font-size:18px}
+.loca-chart small{color:var(--muted);display:block;margin-bottom:14px}
+.loca-chart .cv{position:relative;height:300px}
+.loca-chart.tall .cv{height:340px}
+.loca-stats-row .loca-stat{border:1px solid var(--line);border-radius:14px;background:var(--card);margin-bottom:24px}
+
+
+.modal-backdrop{z-index:1040!important}
+.modal{z-index:1050!important}
