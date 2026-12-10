@@ -1,12 +1,25 @@
 # Loca – Etkinlik Bilet Satış Web Sitesi
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Bootstrap 4](https://img.shields.io/badge/Bootstrap-4-7952B3?logo=bootstrap&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-canl%C4%B1-222?logo=github)
+
 Konser, tiyatro, festival ve spor etkinlikleri için bilet satışı yapan kurgusal bir platform. **TBL303 Web Tasarımı** dersi projesi olarak, hazır bir responsive şablon özelleştirilerek geliştirildi. Sunucu kodu yoktur; içerik yönetimi tarayıcıda çalışan bir yönetim paneliyle yapılır.
 
-**Canlı site:** https://gammzze.github.io/loca/
-**Yönetim paneli:** https://gammzze.github.io/loca/admin/login.html
-(demo hesap: `admin` / `loca2026`)
+- **Canlı site:** https://gammzze.github.io/loca/
+- **Yönetim paneli:** https://gammzze.github.io/loca/admin/login.html (demo hesap: `admin` / `loca2026`)
 
 > Etkinlik, mekan, adres, telefon ve istatistik bilgileri kurgusaldır.
+
+## Ekran görüntüleri
+
+| Ana sayfa | Etkinlikler |
+|---|---|
+| ![Ana sayfa](docs/screenshots/home.png) | ![Etkinlikler](docs/screenshots/events.png) |
+
+![Rakamlarla Loca](docs/screenshots/stats.png)
 
 ## Özellikler
 
